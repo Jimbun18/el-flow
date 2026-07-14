@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <path d="M8 6V26H24" stroke="url(#lf-accent-gradient)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 6H28" stroke="url(#lf-accent-gradient)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 14H24" stroke="url(#lf-accent-gradient)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 6V20" stroke="url(#lf-accent-gradient)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="lf-accent-gradient" x1="8" y1="6" x2="28" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366f1" />
+      <stop offset="0.5" stop-color="#7c3aed" />
+      <stop offset="1" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+</svg>
